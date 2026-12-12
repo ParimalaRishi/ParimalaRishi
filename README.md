@@ -1,31 +1,158 @@
-<h1 align="center">Hi 👋, I'm Parimala Rishi</h1>
-<h3 align="center">A passionate Salesforce developer from India</h3>
-<h3 align="center">A Boy trying to Figure-Out Stuff!!</h3>
+# Hi there, I'm Parimala Rishi 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ParimalaRishi&label=Profile%20views&color=129e00&style=plastic" alt="parimalaRishi" /> </p>
+### DevSecOps Engineer | Kubernetes | OpenShift | AWS | Azure | CI/CD | Cloud Security
 
-- 🌱 I’m currently learning ****Devsecops****
+I'm a DevSecOps Engineer with **3+ years of experience** in automating CI/CD pipelines, managing containerized applications, implementing security practices, and supporting cloud and on-premises infrastructure.
 
-- 📫 How to reach me *rishi136924@gmail.com*
+I work on integrating security into the software delivery lifecycle, automating deployments, managing Kubernetes/OpenShift environments, and improving application reliability.
 
-- ⚡ Fun fact *I think I am funny XD*
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rishi-parimala-36554b186" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rishi-parimala-36554b186" height="30" width="40" /></a>
-<a href="https://fb.com/rishiparimala" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="rishiparimala" height="30" width="40" /></a>
-<a href="https://instagram.com/rishiparimala" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rishiparimala" height="30" width="40" /></a>
-</p>
+## 🚀 Technical Skills
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+### ☁️ Cloud Platforms
+- AWS
+- Microsoft Azure
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+### 🔄 CI/CD & Automation
+- Jenkins
+- Azure DevOps
+- Git
+- GitHub
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=parimalarishi&show_icons=true&locale=en&layout=compact" alt="parimalarishi" /></p>
+### 🐳 Containers & Orchestration
+- Docker
+- Kubernetes
+- Red Hat OpenShift
+- Helm
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=parimalarishi&show_icons=true&locale=en" alt="parimalarishi" /></p>
+### 🔐 DevSecOps & Security
+- SonarQube / SonarCloud
+- Mend
+- Trivy
+- SAST & SCA
+- Container Image Scanning
+- Vulnerability Management
+- Security Quality Gates
+- OWASP Security Practices
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=parimalarishi" alt="parimalarishi" /></a> </p>
+### 🏗️ Infrastructure as Code
+- Terraform
+- Ansible
+- YAML
+- Bash Scripting
+- PowerShell
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=parimalarishi&" alt="parimalarishi" /></p>
+### 📦 Build & Artifact Management
+- Nexus Repository
+- Maven
+- Docker Registry
+
+### 📊 Monitoring & Logging
+- Grafana
+- Elasticsearch
+- Kibana
+
+### 💻 Operating Systems & Scripting
+- Linux
+- Windows
+- Python
+- Bash
+- PowerShell
+
+---
+
+## 🛠️ What I Work On
+
+- Building and maintaining CI/CD pipelines using Jenkins and Azure DevOps.
+- Integrating SonarQube, Mend, and Trivy into CI/CD workflows.
+- Performing SAST, SCA, and container image vulnerability scans.
+- Building and optimizing Docker images using multi-stage Dockerfiles.
+- Deploying and managing applications on Kubernetes and Red Hat OpenShift.
+- Managing application deployments using Helm charts.
+- Automating infrastructure provisioning using Terraform.
+- Managing configuration automation using Ansible.
+- Troubleshooting application, container, pipeline, and infrastructure issues.
+- Implementing container security best practices, including non-root execution and image hardening.
+
+---
+
+## 🔄 DevSecOps Workflow
+
+```text
+Developer Code Commit
+        |
+        v
+   Git Repository
+        |
+        v
+   Jenkins / Azure DevOps
+        |
+        v
+   Build & Unit Testing
+        |
+        v
+   SonarQube Quality Gate
+        |
+        v
+   SAST / SCA Scanning
+        |
+        v
+   Docker Image Build
+        |
+        v
+   Mend / Trivy Scanning
+        |
+        v
+   Container Registry
+        |
+        v
+   Helm Deployment
+        |
+        v
+ Kubernetes / OpenShift
+        |
+        v
+ Monitoring & Logging
+```
+
+---
+
+## ☸️ Kubernetes & OpenShift Expertise
+
+- Application deployment and troubleshooting.
+- Managing Pods, Deployments, Services, and Namespaces.
+- ConfigMaps and Secrets management.
+- Persistent Volumes and Persistent Volume Claims.
+- OpenShift Routes and Kubernetes Ingress.
+- Helm-based application deployments.
+- RBAC and Service Accounts.
+- Security Context Constraints (SCC).
+- Container image hardening.
+- Pod troubleshooting, logs, and events.
+- Application rollback and deployment management.
+
+---
+
+## 📚 Currently Improving My Skills
+
+- Advanced Kubernetes Administration
+- OpenShift Platform Administration
+- Advanced Terraform
+- Cloud Security
+- DevSecOps Automation
+- GitOps and Kubernetes Deployment Strategies
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with DevOps, DevSecOps, Cloud Engineering, and Kubernetes professionals.
+
+### 📫 How to Reach Me
+
+- **Email:** [rishi136924@gmail.com](mailto:rishi136924@gmail.com)
+
+---
+
+**Always learning. Always automating. Always securing.** 🚀
